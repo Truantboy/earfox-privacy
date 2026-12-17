@@ -1,13 +1,11 @@
 # Earfox — Privacy Policy / 隐私政策
 
-> Technical claims in this policy are verified against the app manifest (2026-12-17).
-
 ---
 
 ## English
 
 **Earfox — private voice recording and on-device transcription.**
-Policy effective date: December 17, 2026 · App version: 0.2.0
+Policy effective date: December 18, 2026 · App version: 0.2.0
 
 ### The short version
 
@@ -59,14 +57,14 @@ If we ever add any network capability or data collection, this policy will be up
 ### Contact
 
 ryz5323801@gmail.com
-Developer: <developer name as it appears on Google Play>
+Developer: Truantboy
 
 ---
 
 ## 中文
 
 **Earfox —— 私密录音与本机转写。**
-政策生效日：<日期> · 应用版本：0.1.0
+政策生效日：2026年12月18日 · 应用版本：0.2.0
 
 ### 一句话版本
 
@@ -117,17 +115,6 @@ Earfox 不收集任何数据，包括儿童的数据。它不面向儿童，也�
 
 ### 联系
 
-<上架前替换为真实邮箱别名>
+ryz5323801@gmail.com
 
 ---
-
-## Play Data Safety 对应申报（照此填表）
-
-| 问题 | 申报 |
-|---|---|
-| 是否收集或分享用户数据 | **否（No data collected or shared）** |
-| 理由 | 无 INTERNET 权限、无账号、无统计/崩溃 SDK、无广告；已在 manifest 与代码层面逐条核实 |
-| 数据是否可从上设备删除 | 是（卸载即清除；另提供用户主动导出） |
-| 是否加密传输 | 不适用（不传输） |
-
-⚠️ 一致性提醒：Data Safety 表与政策文案必须与实际 APK 一致。本仓库有构建门禁（J1/J2）保证 `INTERNET` 永不出现——**若将来引入任何联网能力，必须先改政策、再改代码，且要重填 Data Safety**。
